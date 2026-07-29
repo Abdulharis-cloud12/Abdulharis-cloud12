@@ -89,6 +89,28 @@ Configured **IAM permissions, AWS CLI, Elastic Beanstalk environments, and secur
 
 ---
 
+## 📊 AWS EC2 Infrastructure Monitoring with Prometheus & Grafana
+
+**Jul 2026 - Jul 2026**
+
+Built a real-time infrastructure monitoring solution on **AWS EC2** using **Prometheus, Grafana, and Node Exporter**.
+
+The monitoring system:
+
+- Collects Linux system metrics using Node Exporter
+- Scrapes and stores time-series metrics with Prometheus
+- Visualizes infrastructure performance through custom Grafana dashboards
+- Monitors CPU, memory, disk, network traffic, system load, processes, and uptime
+- Runs monitoring components as Linux systemd services on an Ubuntu EC2 instance
+
+Demonstrates practical experience with **cloud infrastructure monitoring, observability, PromQL, Linux administration, and AWS-based DevOps workflows**.
+
+### Technologies
+
+`AWS EC2` • `Prometheus` • `Grafana` • `Node Exporter` • `PromQL` • `Ubuntu` • `Linux` • `Git` • `GitHub`
+
+---
+
 ## ☸️ Cloud-Native Web Application Deployment with Docker & Kubernetes
 **Jun 2026 – Jul 2026**
 
@@ -111,26 +133,6 @@ Configured **ConfigMaps**, **Secrets**, **Persistent Volumes (PV)**, **Persisten
 
 ---
 
-## 🌍 Automated Terraform Infrastructure with Remote State & CI/CD (AWS)
-**Mar 2026**
-
-Designed and implemented an automated Infrastructure as Code (IaC) workflow using **Terraform**, **AWS**, and **GitHub Actions**.
-
-Configured:
-
-- Amazon S3 Remote Backend
-- DynamoDB State Locking
-- Terraform Workspaces
-- Development & Production Environments
-
-Integrated **GitHub Actions** to automatically perform Terraform initialization, planning, and infrastructure deployment on every push, simulating real-world DevOps automation practices.
-
-**Technologies**
-
-`Terraform` • `AWS` • `GitHub Actions` • `Amazon S3` • `DynamoDB` • `IAM`
-
----
-
 ## 🔔 AWS EC2 Launch Monitoring & Alerting System
 **Jul 2025 – Aug 2025**
 
@@ -150,28 +152,6 @@ Designed with reusable architecture that can easily be extended to monitor addit
 **Technologies**
 
 `AWS Lambda` • `CloudTrail` • `EventBridge` • `SNS` • `Python` • `Boto3` • `IAM`
-
----
-
-## 📊 AWS EC2 Infrastructure Monitoring with Prometheus & Grafana
-
-**Jul 2026**
-
-Built a real-time infrastructure monitoring solution on **AWS EC2** using **Prometheus, Grafana, and Node Exporter**.
-
-The monitoring system:
-
-- Collects Linux system metrics using Node Exporter
-- Scrapes and stores time-series metrics with Prometheus
-- Visualizes infrastructure performance through custom Grafana dashboards
-- Monitors CPU, memory, disk, network traffic, system load, processes, and uptime
-- Runs monitoring components as Linux systemd services on an Ubuntu EC2 instance
-
-Demonstrates practical experience with **cloud infrastructure monitoring, observability, PromQL, Linux administration, and AWS-based DevOps workflows**.
-
-### Technologies
-
-`AWS EC2` • `Prometheus` • `Grafana` • `Node Exporter` • `PromQL` • `Ubuntu` • `Linux` • `Git` • `GitHub`
 
 ---
 
