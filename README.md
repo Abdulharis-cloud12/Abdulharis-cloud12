@@ -66,8 +66,30 @@ Currently focusing on:
 
 # 📂 Featured Projects
 
-## ☁️ AWS PaaS Deployment using Elastic Beanstalk & RDS
+## 📊 PipelinePulse – CI/CD Pipeline Health & Analytics Platform
+**Jun 2026 – Nov 2026**
 
+Designed and built a cloud-agnostic **CI/CD pipeline health and analytics platform** engineered to provide real-time visibility into software delivery performance and deployment reliability.
+
+Collected and processed pipeline execution telemetry from CI/CD systems including **Jenkins** and **GitHub Actions**, storing historical execution records and exposing operational metrics for continuous observability.
+
+Implemented end-to-end DevOps observability capabilities including:
+
+- Multi-Platform CI/CD Data Ingestion (Jenkins & GitHub Actions)
+- Pipeline Execution Metrics Processing & Historical Storage
+- Real-Time Telemetry Dashboards with Grafana
+- Automated Threshold Alerting with Prometheus & Alertmanager
+- Containerized & Orchestrated Deployment on Kubernetes
+
+Configured **Prometheus exporters, Grafana dashboards, Alertmanager routing rules, and Kubernetes workloads** to deliver actionable insights into build success rates, execution durations, and failure trends.
+
+### Technologies
+
+`Linux` • `GitHub Actions` • `Jenkins` • `Docker` • `Kubernetes` • `Prometheus` • `Grafana` • `Alertmanager` • `Git` • `GitHub`
+
+---
+
+## ☁️ AWS PaaS Deployment using Elastic Beanstalk & RDS
 **Jul 2026 – Jul 2026**
 
 Designed and deployed a cloud-based web application using **AWS Elastic Beanstalk** and **Amazon RDS (MySQL)**, implementing a managed PaaS architecture for application hosting and database connectivity.
@@ -88,28 +110,6 @@ Configured **IAM permissions, AWS CLI, Elastic Beanstalk environments, and secur
 ### Technologies
 
 `AWS` • `Elastic Beanstalk` • `Amazon RDS` • `MySQL` • `EC2` • `IAM` • `CloudWatch` • `AWS CLI` • `EB CLI` • `Flask` • `Gunicorn` • `Python` • `Git` • `GitHub`
-
----
-
-## 📊 AWS EC2 Infrastructure Monitoring with Prometheus & Grafana
-
-**Jul 2026 - Jul 2026**
-
-Built a real-time infrastructure monitoring solution on **AWS EC2** using **Prometheus, Grafana, and Node Exporter**.
-
-The monitoring system:
-
-- Collects Linux system metrics using Node Exporter
-- Scrapes and stores time-series metrics with Prometheus
-- Visualizes infrastructure performance through custom Grafana dashboards
-- Monitors CPU, memory, disk, network traffic, system load, processes, and uptime
-- Runs monitoring components as Linux systemd services on an Ubuntu EC2 instance
-
-Demonstrates practical experience with **cloud infrastructure monitoring, observability, PromQL, Linux administration, and AWS-based DevOps workflows**.
-
-### Technologies
-
-`AWS EC2` • `Prometheus` • `Grafana` • `Node Exporter` • `PromQL` • `Ubuntu` • `Linux` • `Git` • `GitHub`
 
 ---
 
@@ -154,24 +154,6 @@ Designed with reusable architecture that can easily be extended to monitor addit
 **Technologies**
 
 `AWS Lambda` • `CloudTrail` • `EventBridge` • `SNS` • `Python` • `Boto3` • `IAM`
-
----
-
-# 📜 Certifications
-
-- AWS Cloud Acquisition
-- Cloud Architecture (Great Learning)
-- Introduction to Kubernetes (Alison)
-
----
-
-# 🎯 2026 Goals
-
-- Earn AWS Associate Certifications
-- Build Production-Ready Cloud Projects
-- Master Kubernetes & Terraform
-- Strengthen CI/CD & DevOps Practices
-- Contribute Consistently on GitHub
 
 ---
 
